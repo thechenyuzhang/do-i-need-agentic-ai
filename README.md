@@ -1,15 +1,13 @@
 # Do I need agentic AI?
 
-A design question for teams deciding whether one agent should handle a task or several agents should divide it. This repository contains the project idea and its [MIT license](LICENSE). There is no implemented decision engine yet.
+A design exercise for a weekly reading digest. The question I would ask before adding a second agent is **which mistake could it catch that the first one missed?**
 
-## Try the question on paper
+| Decision | Simplest candidate | What to inspect |
+| --- | --- | --- |
+| Which items are new? | Date filter and exact duplicate check | Repeated links and dates near the cutoff |
+| Which articles explain the trend? | One reviewer with a relevance rubric | Relevant articles the reviewer omitted |
+| Does each summary hold up? | A second reviewer given the claim, article and quoted passage | Unsupported claims caught only on the second pass |
 
-Consider a weekly digest of new articles.
+Compare the last two workflows on the same articles. Record missed articles, unsupported claims, review time and cost. A second reviewer earns a place if the reduction in consequential errors justifies the extra handoff.
 
-1. **Identify what is fixed.** Sorting articles by date and removing exact duplicates can follow explicit rules.
-2. **Isolate the judgment call.** Choosing which articles explain a particular trend requires a criterion for relevance. Try one reviewer with the article list and a short rubric.
-3. **Name a reason to split the work.** A second reviewer might check each claim against the cited article. The handoff would need the claim, the source and the supporting passage.
-
-Compare the designs on the same articles. Count unsupported claims and missed relevant articles, then record review time and cost. If an extra review step catches no additional errors, the simpler workflow is easier to justify.
-
-This is a worked design exercise. It does not score a project or report benchmark results.
+This repository contains the exercise and its [MIT license](LICENSE). There is no implementation or measured comparison yet.
